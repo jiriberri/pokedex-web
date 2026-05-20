@@ -1,3 +1,5 @@
 <Solution>
+  <Project Path="Dominio/Dominio.csproj" />
+  <Project Path="Negocio/Negocio.csproj" />
   <Project Path="WebApp/WebApp.csproj" />
 </Solution>
